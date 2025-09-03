@@ -21,17 +21,37 @@
 
 ## 🔧 Tech Stack
 
-**Languages**  
-`Java` `Python` `PHP` `C#` `JavaScript` `C++` `Dart` `HTML/CSS`
+### 💻 Languages  
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frameworks & Libraries**  
-`Spring Boot` `Laravel` `ASP.NET` `Node.js` `Django` `Flutter` `React.js` `Angular`
+### ⚙️ Frameworks & Libraries  
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-**Databases**  
-`PostgreSQL` `MySQL` `MongoDB` `SQL Server`
-
-**Tools & Platforms**  
-`Docker` `Firebase` `Supabase` `Git` `GitHub` `Burp Suite` `CI/CD` `Odoo ERP`
+### 🛢️ Databases & Tools  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -43,15 +63,11 @@
 - Integrated Sentence-BERT (MiniLM-L6-v2) and cosine similarity to identify and repair broken selectors at runtime.
 - Achieved **90%+ healing accuracy** and reduced manual test maintenance by **40%**.
 
----
-
 ### 🛍️ [Hajat Mobile App](https://github.com/AhmedmohamedAhmed90/HajatMobileApp)
 > **Tech Stack:** Flutter, Node.js, PostgreSQL, Odoo ERP, REST API  
 - Developed a full e-commerce mobile app with cart, voice search, and real-time order tracking.
 - Integrated secure authentication and multiple payment gateways.
 - Synced with Odoo ERP for order & inventory management.
-
----
 
 ### 🧪 [Pharmacy Management System](https://github.com/redtechly/PharmacyLaravel) | [Java Version](https://github.com/redtechly/JavaReact)
 > **Tech Stack:** Laravel, Spring Boot, React  
@@ -59,21 +75,15 @@
 - Role-based dashboards for admins, pharmacists, and sales staff.
 - Live deployment: [Queen Pharmacy](https://queen-pharmacy.vercel.app)
 
----
-
 ### 🛒 [E-Commerce Web App](https://github.com/fathy2028/WBperoject)
 > **Tech Stack:** React, Node.js  
 - Full-stack responsive e-commerce platform.
 - Integrated secure payment gateway, cart, and order management.
 
----
-
 ### 📚 [CS-HUB](https://github.com/AhmedmohamedAhmed90/Cs-Hub)
 > **Tech Stack:** AngularJS, ASP.NET, SQL Server  
 - A social-academic platform for sharing CS educational content.
 - Features include threaded discussions, post reactions, and document sharing.
-
----
 
 ### 🏫 [University Scheduling System](https://github.com/AhmedmohamedAhmed90/Scheduling.net)
 > **Tech Stack:** ASP.NET, React  
@@ -94,15 +104,11 @@
 
 ---
 
-## 🎓 Academic Highlights
+## 📚 Education
 
-- Advanced Software Engineering
-- Software Security & Testing
-- Business Intelligence
-- Software Architecture
-- Data Structures & Algorithms
-- Mobile Development
-- System Analysis & Design
+**Misr International University (MIU)**  
+**Bachelor of Science in Computer Science – Software Engineering Major**  
+📍 Cairo, Egypt | 📅 Sep. 2021 – July 2025
 
 ---
 
@@ -111,24 +117,6 @@
 - 📧 Email: [fathy2111262@miuegypt.edu.eg](mailto:fathy2111262@miuegypt.edu.eg)
 - 💼 LinkedIn: [Fathy Nassef](https://www.linkedin.com/in/fathy-nassef-78ab58258)
 - 🧑‍💻 GitHub: [fathy2028](https://github.com/fathy2028)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fathy2028&show_icons=true&theme=github_dark" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=fathy2028&theme=github-dark" alt="GitHub Streak" />
-</p>
-
----
-
-## 🏆 Achievements
-
-- 🚀 Delivered a 90% success rate in locator healing for UI automation.
-- 🔄 Reduced test maintenance by 40% through ML-powered self-healing.
-- 💡 Designed multi-version backends for scalable pharmacy systems.
-- 📦 Deployed multiple systems to production with Docker and CI/CD.
 
 ---
 
